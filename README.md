@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.png"></p>
+Aaron Sneed<p align="center"><img src="docs/logo.png"></p>
 <h1 align="center">Glance</h1>
 <p align="center">
   <a href="#installation">Install</a> •
